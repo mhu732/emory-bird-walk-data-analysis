@@ -1,1 +1,1 @@
-# emory-bird-walk-data-analysis
+Data analysis project using SQL, Python, and Tableau to answer the question: When and where should the Emory Birding Club host a beginner bird walk?
