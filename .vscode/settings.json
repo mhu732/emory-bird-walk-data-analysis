@@ -12,7 +12,7 @@
             "driver": "MySQL",
             "name": "MySQL Local",
             "username": "root",
-            "database": "dekalb_birding",
+            "database": "lullwater",
             "password": "05098802",
             "connectionTimeout": 30
         }
