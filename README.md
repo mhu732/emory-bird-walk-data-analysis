@@ -1,1 +1,1 @@
-Data analysis project using SQL, Python, and Tableau to answer the question: When and where should the Emory Birding Club host a beginner bird walk?
+Data analysis project using SQL, Python, and Tableau to answer the question: When during the 2027 spring semester should the Emory Birding Club host a beginner bird walk at Lullwater Preserve?
