@@ -20,6 +20,7 @@ SELECT
     num_observers,
     observation_type
 FROM cte_lullwater
+    -- for checklists with group_id, keep only one copy
     WHERE group_id IS NULL
         OR checklist_id IN (
             SELECT MIN(checklist_id)
