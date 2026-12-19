@@ -5,6 +5,7 @@ WITH cte_lullwater AS (
         WHERE locality_name = "Lullwater Preserve, Emory President's Estate"
             AND all_species_reported = "1" -- filter out incomplete checklists
             AND MONTH(observation_date) BETWEEN 1 AND 5 -- Jan to May
+            AND observation_type = "Traveling"
             AND duration_min <= 120
             AND start_time >= "08:00:00"
             AND start_time <=  "20:00:00"
